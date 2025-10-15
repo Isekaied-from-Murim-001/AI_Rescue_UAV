@@ -1,0 +1,24 @@
+# MATLAB gitignore template
+
+# Ignore backup and autosave files
+*.asv
+*.m~
+*.mex*
+*.autosave
+
+# Ignore Simulink build artifacts
+slprj/
+sccprj/
+*.slxc
+*.mdl.r*
+*.slx.r*
+
+# Ignore temporary files
+*.log
+*.tmp
+*.bak
+*.autosave
+
+# OS generated files
+.DS_Store
+Thumbs.db
